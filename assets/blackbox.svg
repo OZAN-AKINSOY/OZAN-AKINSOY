@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#121212"/>
+      <stop offset="0.6" stop-color="#0b0d10"/>
+      <stop offset="1" stop-color="#07131b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.2" cy="0.5" r="0.45">
+      <stop offset="0" stop-color="#60CDFF" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#60CDFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0.6"/>
+    </linearGradient>
+    <mask id="m"><rect x="1010" y="0" width="270" height="400" fill="url(#fade)"/></mask>
+    <filter id="bglow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="r"><rect width="1280" height="400" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .beacon { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .55 } }
+    .flow { stroke-dasharray: 6 10; animation: flow 3s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -64 } }
+  </style>
+  <g clip-path="url(#r)">
+    <rect width="1280" height="400" fill="url(#bg)"/>
+    <rect width="1280" height="400" fill="url(#grid)"/>
+    <rect width="1280" height="400" fill="url(#glow)"/>
+    <g mask="url(#m)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1010.0 166.5 L1016.8 174.3 L1023.6 179.8 L1030.4 182.2 L1037.2 181.3 L1044.0 177.3 L1050.8 170.8 L1057.6 162.7 L1064.4 154.1 L1071.2 146.3 L1078.0 140.3 L1084.8 136.9 L1091.6 136.4 L1098.4 138.9 L1105.2 143.7 L1112.0 150.2 L1118.8 157.1 L1125.6 163.4 L1132.4 168.0 L1139.2 170.0 L1146.0 169.0 L1152.8 164.9 L1159.6 158.1 L1166.4 149.5 L1173.2 140.2 L1180.0 131.3 L1186.8 123.9 L1193.6 119.1 L1200.4 117.4 L1207.2 119.1 L1214.0 123.7 L1220.8 130.8 L1227.6 139.2 L1234.4 147.8 L1241.2 155.4 L1248.0 161.1 L1254.8 164.0 L1261.6 164.0 L1268.4 161.1 L1275.2 155.9 L1282.0 149.3" stroke="#60CDFF" stroke-opacity="0.55" stroke-width="2"/>
+      <path d="M1010.0 270.4 L1016.8 273.5 L1023.6 273.7 L1030.4 271.0 L1037.2 265.5 L1044.0 258.1 L1050.8 249.6 L1057.6 241.1 L1064.4 233.6 L1071.2 228.2 L1078.0 225.4 L1084.8 225.5 L1091.6 228.2 L1098.4 233.0 L1105.2 239.1 L1112.0 245.5 L1118.8 251.1 L1125.6 255.0 L1132.4 256.5 L1139.2 255.3 L1146.0 251.5 L1152.8 245.5 L1159.6 238.3 L1166.4 230.8 L1173.2 224.0 L1180.0 219.0 L1186.8 216.5 L1193.6 217.0 L1200.4 220.4 L1207.2 226.4 L1214.0 234.2 L1220.8 242.9 L1227.6 251.3 L1234.4 258.4 L1241.2 263.4 L1248.0 265.6 L1254.8 265.0 L1261.6 261.8 L1268.4 256.6 L1275.2 250.3 L1282.0 243.9" stroke="#E8E8E8" stroke-opacity="0.22" stroke-width="2"/>
+      <line x1="1180" y1="70" x2="1180" y2="330" stroke="#60CDFF" stroke-opacity="0.35" class="flow"/>
+    </g>
+    <g transform="translate(0,6)"><polygon points="225.0,108.0 304.7,154.0 304.7,246.0 225.0,292.0 145.3,246.0 145.3,154.0" fill="#151515"/><polygon points="225.0,111.7 245.2,123.3 225.0,135.0 204.8,123.3" fill="#555555"/><polygon points="198.4,127.0 218.6,138.7 198.4,150.3 178.3,138.7" fill="#555555"/><polygon points="171.9,142.3 192.1,154.0 171.9,165.7 151.7,154.0" fill="#555555"/><polygon points="251.6,127.0 271.7,138.7 251.6,150.3 231.4,138.7" fill="#555555"/><polygon points="198.4,157.7 218.6,169.3 198.4,181.0 178.3,169.3" fill="#555555"/><polygon points="278.1,142.3 298.3,154.0 278.1,165.7 257.9,154.0" fill="#555555"/><polygon points="251.6,157.7 271.7,169.3 251.6,181.0 231.4,169.3" fill="#555555"/><polygon points="225.0,173.0 245.2,184.7 225.0,196.3 204.8,184.7" fill="#555555"/><polygon points="148.5,244.2 168.7,255.8 168.7,232.5 148.5,220.9" fill="#3f3f3f"/><polygon points="148.5,213.5 168.7,225.1 168.7,201.8 148.5,190.2" fill="#3f3f3f"/><polygon points="148.5,182.8 168.7,194.5 168.7,171.2 148.5,159.5" fill="#3f3f3f"/><polygon points="175.1,259.5 195.3,271.1 195.3,247.8 175.1,236.2" fill="#3f3f3f"/><polygon points="175.1,228.8 195.3,240.5 195.3,217.2 175.1,205.5" fill="#3f3f3f"/><polygon points="175.1,198.2 195.3,209.8 195.3,186.5 175.1,174.9" fill="#3f3f3f"/><polygon points="201.6,274.8 221.8,286.5 221.8,263.2 201.6,251.5" fill="#3f3f3f"/><polygon points="201.6,244.2 221.8,255.8 221.8,232.5 201.6,220.9" fill="#3f3f3f"/><polygon points="201.6,213.5 221.8,225.1 221.8,201.8 201.6,190.2" fill="#3f3f3f"/><polygon points="301.5,244.2 281.3,255.8 281.3,232.5 301.5,220.9" fill="#343434"/><polygon points="301.5,213.5 281.3,225.1 281.3,201.8 301.5,190.2" fill="#343434"/><polygon points="301.5,182.8 281.3,194.5 281.3,171.2 301.5,159.5" fill="#343434"/><polygon points="274.9,259.5 254.7,271.1 254.7,247.8 274.9,236.2" fill="#343434"/><polygon points="274.9,228.8 254.7,240.5 254.7,217.2 274.9,205.5" fill="#343434"/><polygon points="274.9,198.2 254.7,209.8 254.7,186.5 274.9,174.9" fill="#343434"/><polygon points="248.4,274.8 228.2,286.5 228.2,263.2 248.4,251.5" fill="#343434"/><polygon points="248.4,244.2 228.2,255.8 228.2,232.5 248.4,220.9" fill="#343434"/><polygon points="248.4,213.5 228.2,225.1 228.2,201.8 248.4,190.2" fill="#343434"/><polygon points="225.0,142.3 245.2,154.0 225.0,165.7 204.8,154.0" fill="#60CDFF" filter="url(#bglow)" class="beacon"/></g>
+    <text x="400" y="168" font-family="'Segoe UI Variable Display','Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="76" font-weight="800" letter-spacing="14" fill="#E8E8E8">BLACKBOX</text>
+    <text x="404" y="206" font-family="'Segoe UI Variable Display','Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" letter-spacing="5" fill="#8A8A8A">BY OZAN AKINSOY</text>
+    <text x="402" y="262" font-family="'Segoe UI Variable Display','Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="25" fill="#A8A8A8">Precision gold trading engine for <tspan fill="#60CDFF">MetaTrader 5</tspan></text>
+    <g font-family="'Cascadia Code','SF Mono',Consolas,'JetBrains Mono',monospace" font-size="14">
+      <rect x="402" y="292" width="128" height="30" rx="15" fill="#60CDFF" fill-opacity="0.12" stroke="#60CDFF" stroke-opacity="0.35"/>
+      <text x="466" y="312" text-anchor="middle" fill="#60CDFF">MetaTrader 5</text>
+      <rect x="540" y="292" width="110" height="30" rx="15" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="595" y="312" text-anchor="middle" fill="#A8A8A8">Windows</text>
+      <rect x="660" y="292" width="134" height="30" rx="15" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="727" y="312" text-anchor="middle" fill="#A8A8A8">built in Rust</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="399" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+</svg>
