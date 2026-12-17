@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Ozan Akinsoy - Trader, 9 years in the markets">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07060a"/>
+      <stop offset="1" stop-color="#0d0b08"/>
+    </linearGradient>
+    <radialGradient id="a1"><stop offset="0" stop-color="#C9A55A" stop-opacity=".55"/><stop offset="1" stop-color="#C9A55A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="a2"><stop offset="0" stop-color="#7c4dff" stop-opacity=".45"/><stop offset="1" stop-color="#7c4dff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="a3"><stop offset="0" stop-color="#00d4c8" stop-opacity=".30"/><stop offset="1" stop-color="#00d4c8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8F7B52"/>
+      <stop offset=".35" stop-color="#F5DFA0"/>
+      <stop offset=".5" stop-color="#ffffff"/>
+      <stop offset=".65" stop-color="#F5DFA0"/>
+      <stop offset="1" stop-color="#C9A55A"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C9A55A"/>
+      <stop offset=".45" stop-color="#E9CF8C"/>
+      <stop offset=".5" stop-color="#ffffff"/>
+      <stop offset=".55" stop-color="#E9CF8C"/>
+      <stop offset="1" stop-color="#C9A55A"/>
+      <animate attributeName="x1" values="-1200;1200" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2400" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C9A55A" stop-opacity="0"/>
+      <stop offset=".3" stop-color="#C9A55A"/>
+      <stop offset="1" stop-color="#F5DFA0"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9A55A" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#C9A55A" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".045"/>
+    </pattern>
+    <radialGradient id="fade" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
+    <mask id="gm"><rect width="1200" height="380" fill="url(#fade)"/></mask>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="380" rx="22"/></clipPath>
+    <style>
+      .b1{animation:f1 14s ease-in-out infinite}
+      .b2{animation:f2 18s ease-in-out infinite}
+      .b3{animation:f3 16s ease-in-out infinite}
+      @keyframes f1{50%{transform:translate(120px,40px)}}
+      @keyframes f2{50%{transform:translate(-140px,-30px)}}
+      @keyframes f3{50%{transform:translate(60px,-50px)}}
+      .dot{animation:p 1.8s ease-in-out infinite}
+      @keyframes p{50%{opacity:.25}}
+      .ring{transform-origin:1128px 92px;animation:r 2.4s ease-out infinite}
+      .comet{stroke-dasharray:140 1500;animation:cm 3.5s linear infinite}
+      @keyframes cm{from{stroke-dashoffset:1640}to{stroke-dashoffset:0}}
+      @keyframes r{0%{opacity:.8;transform:scale(.4)}100%{opacity:0;transform:scale(2.4)}}
+      .tick{animation:tk 30s linear infinite}
+      @keyframes tk{to{transform:translateX(-600px)}}
+      @media (prefers-reduced-motion:reduce){*{animation:none!important}
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="380" fill="url(#bg)"/>
+    <g filter="url(#blur)">
+      <circle class="b1" cx="220" cy="90" r="200" fill="url(#a1)"/>
+      <circle class="b2" cx="1000" cy="300" r="230" fill="url(#a2)"/>
+      <circle class="b3" cx="700" cy="40" r="170" fill="url(#a3)"/>
+    </g>
+    <rect width="1200" height="380" fill="url(#grid)" mask="url(#gm)"/>
+
+    <!-- chart -->
+    <path class="areaf" d="M560 300 L600 282 L640 290 L680 262 L720 270 L760 236 L800 248 L840 214 L880 222 L920 184 L960 196 L1000 158 L1040 168 L1080 126 L1128 92 L1128 380 L560 380Z" fill="url(#area)"/>
+    <path class="draw" d="M560 300 L600 282 L640 290 L680 262 L720 270 L760 236 L800 248 L840 214 L880 222 L920 184 L960 196 L1000 158 L1040 168 L1080 126 L1128 92" fill="none" stroke="url(#line)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" filter="url(#glow)"/>
+    <path class="comet" d="M560 300 L600 282 L640 290 L680 262 L720 270 L760 236 L800 248 L840 214 L880 222 L920 184 L960 196 L1000 158 L1040 168 L1080 126 L1128 92" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" filter="url(#glow)"/>
+    <circle class="ring" cx="1128" cy="92" r="10" fill="none" stroke="#F5DFA0" stroke-width="2"/>
+    <circle cx="1128" cy="92" r="4.5" fill="#fff" class="areaf"/>
+
+    <!-- text -->
+    <g font-family="'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif">
+      <g class="up d1">
+        <rect x="64" y="70" width="214" height="30" rx="15" fill="#ffffff" fill-opacity=".05" stroke="#C9A55A" stroke-opacity=".45"/>
+        <circle class="dot" cx="84" cy="85" r="4" fill="#5CE0A0"/>
+        <text x="98" y="90" font-size="13" letter-spacing="2.2" fill="#E9DFC6" font-weight="600">BUILDING BLACKBOX</text>
+      </g>
+      <text class="up d2" x="60" y="182" font-size="86" font-weight="800" letter-spacing="-2" fill="url(#shine)">Ozan Akinsoy</text>
+      <text class="up d3" x="64" y="226" font-size="22" fill="#cfc6b3" letter-spacing=".5">Trader <tspan fill="#C9A55A">·</tspan> 9 years in the markets <tspan fill="#C9A55A">·</tspan> Tool builder</text>
+      <g class="up d4" font-size="13" font-weight="600" letter-spacing="1.5">
+        <rect x="64" y="258" width="92" height="28" rx="8" fill="#C9A55A" fill-opacity=".12" stroke="#C9A55A" stroke-opacity=".35"/>
+        <text x="110" y="277" text-anchor="middle" fill="#F5DFA0">MT5</text>
+        <rect x="166" y="258" width="92" height="28" rx="8" fill="#C9A55A" fill-opacity=".12" stroke="#C9A55A" stroke-opacity=".35"/>
+        <text x="212" y="277" text-anchor="middle" fill="#F5DFA0">RUST</text>
+        <rect x="268" y="258" width="122" height="28" rx="8" fill="#C9A55A" fill-opacity=".12" stroke="#C9A55A" stroke-opacity=".35"/>
+        <text x="329" y="277" text-anchor="middle" fill="#F5DFA0">DISCIPLINE</text>
+      </g>
+    </g>
+
+    <!-- bottom ticker -->
+    <rect y="338" width="1200" height="42" fill="#000" fill-opacity=".35"/>
+    <line x1="0" y1="338" x2="1200" y2="338" stroke="#C9A55A" stroke-opacity=".25"/>
+    <g class="tick" font-family="Consolas,'SF Mono',monospace" font-size="13" letter-spacing="3" fill="#8F7B52">
+      <text x="0" y="364" textLength="565" lengthAdjust="spacing">◆ DISCIPLINE ◆ PATIENCE ◆ PRECISION ◆ BLACKBOX</text>
+      <text x="600" y="364" textLength="565" lengthAdjust="spacing">◆ DISCIPLINE ◆ PATIENCE ◆ PRECISION ◆ BLACKBOX</text>
+      <text x="1200" y="364" textLength="565" lengthAdjust="spacing">◆ DISCIPLINE ◆ PATIENCE ◆ PRECISION ◆ BLACKBOX</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="379" rx="22" fill="none" stroke="#C9A55A" stroke-opacity=".35"/>
+</svg>
