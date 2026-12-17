@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-vibe.svg" alt="Ozan Akinsoy — Trader · 9 years in the markets" width="100%">
+  <img src="assets/header-term.svg" alt="OZAN AKINSOY — Trader · 9 years in the markets" width="100%">
 </p>
 
 <br>
