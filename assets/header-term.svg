@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="OZAN AKINSOY - Trader, 9 years in the markets">
+  <defs>
+    <radialGradient id="vig" cx=".5" cy=".45" r=".75">
+      <stop offset="0" stop-color="#0c1a12"/>
+      <stop offset="1" stop-color="#030605"/>
+    </radialGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1.4" fill="#000" fill-opacity=".35"/>
+    </pattern>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#39ff88" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#39ff88" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#39ff88" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF1C8"/>
+      <stop offset="1" stop-color="#E2B456"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-40%" width="120%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="bigglow" x="-10%" y="-50%" width="120%" height="200%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="win"><rect x="40" y="22" width="1120" height="356" rx="14"/></clipPath>
+
+    <!-- typing clips: loop 12s, each line types in, all clear at the end -->
+    <clipPath id="t1"><rect x="70" y="80" height="45" width="300"><animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;300;300;0" keyTimes="0;.025;.09;.97;1"/></rect></clipPath>
+    <clipPath id="t2"><rect x="70" y="126" height="74" width="640"><animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;640;640;0" keyTimes="0;.11;.21;.97;1"/></rect></clipPath>
+    <clipPath id="t3"><rect x="70" y="204" height="32" width="360"><animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;360;360;0" keyTimes="0;.25;.33;.97;1"/></rect></clipPath>
+    <clipPath id="t4"><rect x="70" y="238" height="32" width="520"><animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;520;520;0" keyTimes="0;.35;.38;.97;1"/></rect></clipPath>
+    <clipPath id="t5"><rect x="70" y="276" height="32" width="420"><animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;420;420;0" keyTimes="0;.42;.51;.97;1"/></rect></clipPath>
+    <clipPath id="t6"><rect x="70" y="310" height="32" width="620"><animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;620;620;0" keyTimes="0;.54;.57;.97;1"/></rect></clipPath>
+    <clipPath id="t7"><rect x="70" y="344" height="30" width="200"><animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;200;200;0" keyTimes="0;.6;.61;.97;1"/></rect></clipPath>
+
+    <style>
+      .cur{animation:bl 1s steps(1) infinite}
+      @keyframes bl{50%{opacity:0}}
+      .beam{animation:bm 6s linear infinite}
+      @keyframes bm{from{transform:translateY(-120px)}to{transform:translateY(420px)}}
+      .fl{animation:fk 5s steps(1) infinite}
+      @keyframes fk{0%,100%{opacity:1}92%{opacity:.85}94%{opacity:1}96%{opacity:.9}}
+      .rain{animation:rn 9s linear infinite}
+      .r2{animation-duration:12s;animation-delay:-4s}.r3{animation-duration:7s;animation-delay:-2s}
+      @keyframes rn{from{transform:translateY(-260px)}to{transform:translateY(260px)}}
+      @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="400" rx="20" fill="#020403"/>
+
+  <!-- terminal window -->
+  <g clip-path="url(#win)" class="fl">
+    <rect x="40" y="22" width="1120" height="356" fill="url(#vig)"/>
+
+    <!-- faint code rain on the right -->
+    <g font-family="Consolas,'Courier New',monospace" font-size="15" fill="#39ff88" fill-opacity=".16" text-anchor="middle">
+      <g class="rain"><text x="900" y="0"><tspan x="900" dy="0">1</tspan><tspan x="900" dy="22">0</tspan><tspan x="900" dy="22">7</tspan><tspan x="900" dy="22">B</tspan><tspan x="900" dy="22">1</tspan><tspan x="900" dy="22">E</tspan><tspan x="900" dy="22">0</tspan><tspan x="900" dy="22">4</tspan><tspan x="900" dy="22">9</tspan><tspan x="900" dy="22">1</tspan><tspan x="900" dy="22">F</tspan><tspan x="900" dy="22">0</tspan><tspan x="900" dy="22">3</tspan><tspan x="900" dy="22">1</tspan><tspan x="900" dy="22">A</tspan><tspan x="900" dy="22">0</tspan><tspan x="900" dy="22">8</tspan><tspan x="900" dy="22">1</tspan></text></g>
+      <g class="rain r2"><text x="960" y="0"><tspan x="960" dy="0">0</tspan><tspan x="960" dy="22">X</tspan><tspan x="960" dy="22">5</tspan><tspan x="960" dy="22">1</tspan><tspan x="960" dy="22">0</tspan><tspan x="960" dy="22">C</tspan><tspan x="960" dy="22">1</tspan><tspan x="960" dy="22">1</tspan><tspan x="960" dy="22">0</tspan><tspan x="960" dy="22">2</tspan><tspan x="960" dy="22">D</tspan><tspan x="960" dy="22">1</tspan><tspan x="960" dy="22">6</tspan><tspan x="960" dy="22">0</tspan><tspan x="960" dy="22">1</tspan><tspan x="960" dy="22">B</tspan><tspan x="960" dy="22">0</tspan><tspan x="960" dy="22">9</tspan></text></g>
+      <g class="rain r3"><text x="1020" y="0"><tspan x="1020" dy="0">F</tspan><tspan x="1020" dy="22">1</tspan><tspan x="1020" dy="22">0</tspan><tspan x="1020" dy="22">3</tspan><tspan x="1020" dy="22">1</tspan><tspan x="1020" dy="22">0</tspan><tspan x="1020" dy="22">E</tspan><tspan x="1020" dy="22">7</tspan><tspan x="1020" dy="22">1</tspan><tspan x="1020" dy="22">0</tspan><tspan x="1020" dy="22">A</tspan><tspan x="1020" dy="22">4</tspan><tspan x="1020" dy="22">1</tspan><tspan x="1020" dy="22">0</tspan><tspan x="1020" dy="22">1</tspan><tspan x="1020" dy="22">C</tspan><tspan x="1020" dy="22">8</tspan><tspan x="1020" dy="22">0</tspan></text></g>
+      <g class="rain"><text x="1080" y="0"><tspan x="1080" dy="0">1</tspan><tspan x="1080" dy="22">1</tspan><tspan x="1080" dy="22">D</tspan><tspan x="1080" dy="22">0</tspan><tspan x="1080" dy="22">6</tspan><tspan x="1080" dy="22">1</tspan><tspan x="1080" dy="22">0</tspan><tspan x="1080" dy="22">B</tspan><tspan x="1080" dy="22">2</tspan><tspan x="1080" dy="22">1</tspan><tspan x="1080" dy="22">0</tspan><tspan x="1080" dy="22">F</tspan><tspan x="1080" dy="22">1</tspan><tspan x="1080" dy="22">5</tspan><tspan x="1080" dy="22">0</tspan><tspan x="1080" dy="22">E</tspan><tspan x="1080" dy="22">1</tspan><tspan x="1080" dy="22">0</tspan></text></g>
+    </g>
+
+    <!-- title bar -->
+    <rect x="40" y="22" width="1120" height="38" fill="#0a120d"/>
+    <line x1="40" y1="60" x2="1160" y2="60" stroke="#39ff88" stroke-opacity=".18"/>
+    <circle cx="66" cy="41" r="6.5" fill="#ff5f57"/>
+    <circle cx="88" cy="41" r="6.5" fill="#febc2e"/>
+    <circle cx="110" cy="41" r="6.5" fill="#28c840"/>
+    <text x="600" y="46" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="14" fill="#7fa58c">ozan@blackbox: ~</text>
+
+    <!-- lines -->
+    <g font-family="Consolas,'Cascadia Mono','Courier New',monospace">
+      <text clip-path="url(#t1)" x="74" y="108" font-size="21" filter="url(#glow)"><tspan fill="#39ff88">➜</tspan><tspan fill="#5cc8ff">  ~ </tspan><tspan fill="#e8f5ec">whoami</tspan></text>
+      <text clip-path="url(#t2)" x="72" y="182" font-size="64" font-weight="700" letter-spacing="3" fill="url(#name)" filter="url(#bigglow)">OZAN AKINSOY</text>
+      <text clip-path="url(#t3)" x="74" y="228" font-size="21" filter="url(#glow)"><tspan fill="#39ff88">➜</tspan><tspan fill="#5cc8ff">  ~ </tspan><tspan fill="#e8f5ec">cat about.txt</tspan></text>
+      <text clip-path="url(#t4)" x="74" y="262" font-size="21" fill="#E2B456" filter="url(#glow)">Trader · 9 years in the markets</text>
+      <text clip-path="url(#t5)" x="74" y="300" font-size="21" filter="url(#glow)"><tspan fill="#39ff88">➜</tspan><tspan fill="#5cc8ff">  ~ </tspan><tspan fill="#e8f5ec">ls ./projects</tspan></text>
+      <text clip-path="url(#t6)" x="74" y="334" font-size="21" filter="url(#glow)"><tspan fill="#39ff88">[ OK ]</tspan><tspan fill="#E2B456"> BLACKBOX</tspan><tspan fill="#9fbfa9">  · MetaTrader 5 · Rust</tspan></text>
+      <g clip-path="url(#t7)">
+        <text x="74" y="366" font-size="21" filter="url(#glow)"><tspan fill="#39ff88">➜</tspan><tspan fill="#5cc8ff">  ~</tspan></text>
+        <rect class="cur" x="132" y="349" width="12" height="22" fill="#39ff88" filter="url(#glow)"/>
+      </g>
+    </g>
+
+    <!-- CRT effects -->
+    <rect x="40" y="22" width="1120" height="356" fill="url(#scan)"/>
+    <rect class="beam" x="40" y="0" width="1120" height="120" fill="url(#beam)"/>
+  </g>
+  <rect x="40.5" y="22.5" width="1119" height="355" rx="14" fill="none" stroke="#39ff88" stroke-opacity=".35"/>
+</svg>
