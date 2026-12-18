@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-term.svg" alt="OZAN AKINSOY — Trader · 9 years in the markets" width="100%">
+  <img src="assets/header-site.svg" alt="OZAN AKINSOY — Quiet, precise tools for serious traders" width="100%">
 </p>
 
 <br>
@@ -18,9 +18,9 @@
 </a>
 
 <p align="center">
-  <a href="https://github.com/OZAN-AKINSOY/blackbox-releases/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/OZAN-AKINSOY/blackbox-releases?style=flat-square&label=release&labelColor=0b0a08&color=C9A55A"></a>
-  <a href="https://github.com/OZAN-AKINSOY/blackbox-releases/releases/latest/download/BLACKBOX-Setup.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/download-Windows-0b0a08?style=flat-square&labelColor=0b0a08&color=C9A55A"></a>
-  <a href="https://github.com/OZAN-AKINSOY/blackbox-releases#-interface"><img alt="Screenshots" src="https://img.shields.io/badge/see-interface-0b0a08?style=flat-square&labelColor=0b0a08&color=8F7B52"></a>
+  <a href="https://github.com/OZAN-AKINSOY/blackbox-releases/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/OZAN-AKINSOY/blackbox-releases?style=flat-square&label=release&labelColor=000000&color=3d63f5"></a>
+  <a href="https://github.com/OZAN-AKINSOY/blackbox-releases/releases/latest/download/BLACKBOX-Setup.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/download-Windows-3d63f5?style=flat-square&labelColor=000000&color=3d63f5"></a>
+  <a href="https://github.com/OZAN-AKINSOY/blackbox-releases#-interface"><img alt="Screenshots" src="https://img.shields.io/badge/see-interface-000000?style=flat-square&labelColor=000000&color=262626"></a>
 </p>
 
 <br>
@@ -28,11 +28,11 @@
 <h3 align="center">◆ &nbsp;Craft&nbsp; ◆</h3>
 
 <p align="center">
-  <img alt="Trading" src="https://img.shields.io/badge/Trading-9%20years-0b0a08?style=for-the-badge&labelColor=0b0a08&color=C9A55A">
-  <img alt="MetaTrader 5" src="https://img.shields.io/badge/MetaTrader%205-0b0a08?style=for-the-badge&color=0b0a08">
-  <img alt="Rust" src="https://img.shields.io/badge/Rust-0b0a08?style=for-the-badge&logo=rust&logoColor=C9A55A">
-  <img alt="C#" src="https://img.shields.io/badge/C%23-0b0a08?style=for-the-badge&logo=dotnet&logoColor=C9A55A">
-  <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-0b0a08?style=for-the-badge&logo=cloudflare&logoColor=C9A55A">
+  <img alt="Trading" src="https://img.shields.io/badge/Trading-9%20years-000000?style=for-the-badge&labelColor=000000&color=3d63f5">
+  <img alt="MetaTrader 5" src="https://img.shields.io/badge/MetaTrader%205-000000?style=for-the-badge&color=000000">
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=f5f5f5">
+  <img alt="C#" src="https://img.shields.io/badge/C%23-000000?style=for-the-badge&logo=dotnet&logoColor=f5f5f5">
+  <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-000000?style=for-the-badge&logo=cloudflare&logoColor=f5f5f5">
 </p>
 
 <br>

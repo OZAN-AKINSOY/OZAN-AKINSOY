@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="OZAN AKINSOY - Quiet, precise tools for serious traders">
+  <defs>
+    <clipPath id="r"><rect width="1200" height="420" rx="16"/></clipPath>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".05"/>
+    </pattern>
+    <radialGradient id="fade" cx=".5" cy=".42" r=".6">
+      <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gm"><rect width="1200" height="420" fill="url(#fade)"/></mask>
+    <radialGradient id="glow" cx=".5" cy="0" r=".55">
+      <stop offset="0" stop-color="#ffb050" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#ffb050" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    @font-face{font-family:"OZH";font-weight:900;src:url(data:font/woff2;base64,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) format("woff2")}
+    .h{font-family:"OZH",Inter,"Segoe UI Black","Arial Black",sans-serif;font-weight:900}
+    .sans{font-family:Inter,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+    .mono{font-family:"JetBrains Mono",ui-monospace,Consolas,Menlo,monospace}
+    .dot{animation:blink 2.4s ease-in-out infinite}
+    @keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
+  </style>
+
+  <g clip-path="url(#r)">
+    <rect width="1200" height="420" fill="#000"/>
+    <rect width="1200" height="420" fill="url(#grid)" mask="url(#gm)"/>
+    <rect width="1200" height="420" fill="url(#glow)"/>
+
+    <!-- nav row -->
+    <g transform="translate(48 30)">
+      <svg x="0" y="0" width="22" height="22" viewBox="172 172 680 680">
+        <path fill="#e2e5ea" fill-rule="evenodd" d="M413 179L611 287V503L413 611L215 503V287ZM413 287L502 341V449L413 502L323 449V341Z"/>
+        <path fill="#a1a8b2" d="M458 521H809V611L629 746H809V845H458V746L638 611H458Z"/>
+      </svg>
+      <text x="34" y="16" class="sans" font-size="14" font-weight="600" letter-spacing="1" fill="#a3a3a3">OZAN AKINSOY</text>
+    </g>
+    <text x="1152" y="46" text-anchor="end" class="mono" font-size="12.5" fill="#737373">ozan-akinsoy.github.io</text>
+    <line x1="0" x2="1200" y1="82" y2="82" stroke="#ffffff" stroke-opacity=".08"/>
+
+    <!-- badge -->
+    <rect x="452" y="118" width="296" height="32" rx="16" fill="#0a0a0a" stroke="#ffffff" stroke-opacity=".14"/>
+    <circle class="dot" cx="474" cy="134" r="4" fill="#ffb050"/>
+    <text x="488" y="139" class="sans" font-size="14" fill="#d4d4d4">Trader · 9 years in the markets</text>
+
+    <!-- headline -->
+    <text x="600" y="216" text-anchor="middle" class="h" font-size="56" letter-spacing="-2" fill="#f5f5f5">QUIET, PRECISE TOOLS FOR</text>
+    <text x="600" y="280" text-anchor="middle" class="h" font-size="56" letter-spacing="-2" fill="#f5f5f5">SERIOUS TRADERS.</text>
+
+    <!-- tools row -->
+    <g class="mono" font-size="13">
+      <rect x="228" y="318" width="744" height="48" rx="10" fill="#050505" stroke="#ffffff" stroke-opacity=".08"/>
+      <line x1="414" x2="414" y1="318" y2="366" stroke="#ffffff" stroke-opacity=".08"/>
+      <line x1="600" x2="600" y1="318" y2="366" stroke="#ffffff" stroke-opacity=".08"/>
+      <line x1="786" x2="786" y1="318" y2="366" stroke="#ffffff" stroke-opacity=".08"/>
+      <circle cx="262" cy="342" r="3.5" fill="#60cdff"/><text x="274" y="347" fill="#e5e5e5">BLACKBOX</text>
+      <circle cx="448" cy="342" r="3.5" fill="#34e0b8"/><text x="460" y="347" fill="#e5e5e5">RiskManager</text>
+      <circle cx="634" cy="342" r="3.5" fill="#c084fc"/><text x="646" y="347" fill="#e5e5e5">OZ Copier</text>
+      <circle cx="820" cy="342" r="3.5" fill="#d9ff43"/><text x="832" y="347" fill="#e5e5e5">Hyper Hft</text>
+    </g>
+
+    <text x="600" y="398" text-anchor="middle" class="mono" font-size="11.5" letter-spacing="2" fill="#525252">MT4 · MT5 · DISCIPLINE · PATIENCE · PRECISION</text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="419" rx="15.5" fill="none" stroke="#ffffff" stroke-opacity=".10"/>
+</svg>
