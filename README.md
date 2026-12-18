@@ -23,12 +23,12 @@
 
 <table align="center">
   <tr>
-    <td width="50%"><a href="https://ozan-akinsoy.github.io/blackbox/"><img src="assets/card-blackbox.svg" alt="BLACKBOX — precision gold trading engine for MT5" width="100%"></a></td>
-    <td width="50%"><a href="https://ozan-akinsoy.github.io/risk-manager/"><img src="assets/card-riskmanager.svg" alt="OZ RiskManager — risk-first Expert Advisor for MT5" width="100%"></a></td>
+    <td width="50%"><a href="https://ozan-akinsoy.github.io/#/blackbox"><img src="assets/card-blackbox.svg" alt="BLACKBOX — precision gold trading engine for MT5" width="100%"></a></td>
+    <td width="50%"><a href="https://ozan-akinsoy.github.io/#/risk-manager"><img src="assets/card-riskmanager.svg" alt="OZ RiskManager — risk-first Expert Advisor for MT5" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://ozan-akinsoy.github.io/oz-copier/"><img src="assets/card-oz-copier.svg" alt="OZ Copier — trade copier for MT4 and MT5" width="100%"></a></td>
-    <td width="50%"><a href="https://ozan-akinsoy.github.io/hyper-hft/"><img src="assets/card-hyper-hft.svg" alt="Hyper Hft — native Rust app for MT4 and MT5, coming soon" width="100%"></a></td>
+    <td width="50%"><a href="https://ozan-akinsoy.github.io/#/oz-copier"><img src="assets/card-oz-copier.svg" alt="OZ Copier — trade copier for MT4 and MT5" width="100%"></a></td>
+    <td width="50%"><a href="https://ozan-akinsoy.github.io/#/hyper-hft"><img src="assets/card-hyper-hft.svg" alt="Hyper Hft — native Rust app for MT4 and MT5, coming soon" width="100%"></a></td>
   </tr>
 </table>
 
